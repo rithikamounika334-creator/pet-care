@@ -1,0 +1,20 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #eef2ff; color: #202336; }
+button, input, select { font: inherit; }
+.app { width: min(1080px, 92vw); margin: auto; padding: 30px 0; display: grid; grid-template-columns: 1fr; gap: 18px; }
+.form-panel { background: white; border: 1px solid #cbd3f3; border-radius: 8px; padding: 18px; display: grid; grid-template-columns: 240px 1fr; gap: 18px; align-items: start; }
+h1 { margin: 0; font-size: clamp(2.1rem, 6vw, 4rem); line-height: 1; color: #4c3f91; }
+form { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+input, select { width: 100%; min-width: 0; padding: 12px; border: 1px solid #b7c0e2; border-radius: 6px; background: #fbfcff; }
+input[type="date"] { cursor: pointer; color-scheme: light; }
+input[type="date"]::-webkit-calendar-picker-indicator { width: 22px; height: 22px; padding: 4px; border-radius: 6px; background-color: #dfe5ff; cursor: pointer; opacity: 1; filter: invert(24%) sepia(30%) saturate(1741%) hue-rotate(218deg) brightness(90%) contrast(90%); }
+button { border: 0; border-radius: 6px; padding: 11px 13px; background: #4c3f91; color: white; cursor: pointer; font-weight: 700; }
+.danger { background: #d34b5a; margin-left: 8px; }
+.list { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+article { position: relative; display: grid; grid-template-columns: 104px 1fr; gap: 14px; background: white; border: 1px solid #cbd3f3; border-radius: 8px; padding: 12px; }
+article::before { content: ""; position: absolute; left: 122px; top: 10px; bottom: 10px; border-left: 1px dashed #b7c0e2; }
+article img { width: 104px; aspect-ratio: 1; object-fit: cover; border-radius: 8px; background: #dfe5ff; }
+article div { display: grid; gap: 8px; align-content: center; padding-left: 12px; }
+h2, p { margin: 0; }
+span { color: #4c3f91; font-weight: 700; }
+@media (max-width: 780px) { .form-panel, form, article { grid-template-columns: 1fr; } article::before { display: none; } article img { width: 100%; } article div { padding-left: 0; } }
