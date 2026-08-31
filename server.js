@@ -28,7 +28,6 @@ const petSchema = new mongoose.Schema(
 );
 
 const Pet = mongoose.model("Pet", petSchema);
-const Pet = mongoose.model("Pet", petSchema);
 
 app.get("/api/items", async (_req, res) => res.json(await Pet.find().sort({ createdAt: -1 })));
 app.post("/api/items", async (req, res) => res.status(201).json(await Pet.create(req.body)));
